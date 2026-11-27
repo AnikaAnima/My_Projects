@@ -1,0 +1,57 @@
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\bin\Debug\SuperShopManagementSystem.exe.config
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\bin\Debug\SuperShopManagementSystem.exe
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\bin\Debug\SuperShopManagementSystem.pdb
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.csproj.AssemblyReference.cache
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.Properties.Resources.resources
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.csproj.GenerateResource.cache
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.exe
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.pdb
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormLogin.resources
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormAdmin.resources
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormProduct.resources
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormSalesmen.resources
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormBuyers.resources
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormAccount.resources
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormSalesmenLogin.resources
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormBill.resources
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.exe.config
+C:\Users\LAPTOP BD\Desktop\Badhon\Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormCngAdminPass.resources
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\bin\Debug\SuperShopManagementSystem.exe.config
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\bin\Debug\SuperShopManagementSystem.exe
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\bin\Debug\SuperShopManagementSystem.pdb
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.csproj.AssemblyReference.cache
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormCngAdminPass.resources
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormLogin.resources
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormProduct.resources
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormSalesmen.resources
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.Properties.Resources.resources
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.csproj.GenerateResource.cache
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.exe
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.pdb
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormAdminDashboard.resources
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormSalesmenDashboard.resources
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormPayment.resources
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.Bill.resources
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.exe.config
+C:\Users\LAPTOP BD\Desktop\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormSalesRecords.resources
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\bin\Debug\SuperShopManagementSystem.exe.config
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\bin\Debug\SuperShopManagementSystem.exe
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\bin\Debug\SuperShopManagementSystem.pdb
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.csproj.AssemblyReference.cache
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.exe.config
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.Bill.resources
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormPayment.resources
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormAdminDashboard.resources
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormCngAdminPass.resources
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormLogin.resources
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormProduct.resources
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormSalesmen.resources
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormSalesmenDashboard.resources
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.FormSalesRecords.resources
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.Properties.Resources.resources
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.csproj.GenerateResource.cache
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.exe
+C:\Users\LAPTOP BD\Desktop\C# Final Project\SuperShopManagementSystem\SuperShopManagementSystem\obj\Debug\SuperShopManagementSystem.pdb

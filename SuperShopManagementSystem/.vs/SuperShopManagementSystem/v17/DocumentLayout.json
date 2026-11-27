@@ -1,0 +1,350 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|d:\\badhon\\project\\c# final project\\supershopmanagementsystem\\supershopmanagementsystem\\formproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formsalesrecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formsalesrecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formsalesmendashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formsalesmendashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formsalesmen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formsalesmen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formcngadminpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formcngadminpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formcngadminpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formcngadminpass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formsalesmendashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formsalesmendashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formsalesrecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formsalesrecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\formsalesmen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\formsalesmen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\bill.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\bill.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\supershopmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{623648CA-31CF-4AFF-B416-7FD2D6B97F13}|SuperShopManagementSystem\\SuperShopManagementSystem.csproj|solutionrelative:supershopmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormSalesmenDashboard.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesmenDashboard.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormSalesmenDashboard.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesmenDashboard.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\FormSalesmenDashboard.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA/wIEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T12:49:11.865Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormPayment.cs [Design]",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormPayment.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormPayment.cs",
+              "ToolTip": "C:\\Users\\LAPTOP BD\\Desktop\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormPayment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T18:51:30.409Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormPayment.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormPayment.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormPayment.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormPayment.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\FormPayment.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T18:59:28.709Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Bill.cs [Design]",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\Bill.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\Bill.cs",
+              "ToolTip": "C:\\Users\\LAPTOP BD\\Desktop\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\Bill.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T19:22:56.474Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormSalesRecords.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesRecords.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormSalesRecords.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesRecords.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\FormSalesRecords.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAApwFYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T06:52:00.437Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormSalesRecords.cs [Design]",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesRecords.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormSalesRecords.cs",
+              "ToolTip": "C:\\Users\\LAPTOP BD\\Desktop\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesRecords.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T06:33:29.577Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormProduct.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormProduct.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormProduct.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormProduct.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\FormProduct.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAmwLIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T02:03:31.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormProduct.cs [Design]",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormProduct.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormProduct.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormProduct.cs [Design]",
+              "RelativeToolTip": "SuperShopManagementSystem\\FormProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T06:52:35.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormLogin.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\LAPTOP BD\\Desktop\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T15:07:05.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormSalesmen.cs [Design]",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesmen.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormSalesmen.cs",
+              "ToolTip": "C:\\Users\\LAPTOP BD\\Desktop\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesmen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T02:02:17.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormSalesmenDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesmenDashboard.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormSalesmenDashboard.cs",
+              "ToolTip": "C:\\Users\\LAPTOP BD\\Desktop\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesmenDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T07:00:47.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormCngAdminPass.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormCngAdminPass.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormCngAdminPass.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormCngAdminPass.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\FormCngAdminPass.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAApwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T02:00:05.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormCngAdminPass.cs [Design]",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormCngAdminPass.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormCngAdminPass.cs",
+              "ToolTip": "C:\\Users\\LAPTOP BD\\Desktop\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormCngAdminPass.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T02:00:02.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormAdminDashboard.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormAdminDashboard.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormAdminDashboard.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormAdminDashboard.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\FormAdminDashboard.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA7wDAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T06:32:47.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormAdminDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormAdminDashboard.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormAdminDashboard.cs",
+              "ToolTip": "C:\\Users\\LAPTOP BD\\Desktop\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormAdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T06:31:13.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\DataAccess.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\DataAccess.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\DataAccess.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\DataAccess.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAADwv0kAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T07:34:18.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormLogin.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormLogin.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormLogin.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\FormLogin.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowCEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:15:39.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Bill.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\Bill.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\Bill.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\Bill.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\Bill.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T10:48:04.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormSalesmen.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesmen.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\FormSalesmen.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\FormSalesmen.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\FormSalesmen.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAArwL8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T02:02:22.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Bill.Designer.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\Bill.Designer.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\Bill.Designer.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\Bill.Designer.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\Bill.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T13:16:49.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "SuperShopManagementSystem\\Program.cs",
+              "ToolTip": "D:\\Badhon\\Project\\C# Final Project\\SuperShopManagementSystem\\SuperShopManagementSystem\\Program.cs",
+              "RelativeToolTip": "SuperShopManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:01:46.546Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
